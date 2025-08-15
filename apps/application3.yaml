@@ -1,0 +1,19 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: application3
+  namespace: argocd
+spec:
+  destination:
+    namespace: application3
+    server: https://172.16.0.49:6443
+  project: default
+  source:
+    path: application3
+    repoURL: https://github.com/sabggg/gitops-appofapps.git
+    targetRevision: main
+    directory:
+      recurse: true
+  syncPolicy:
+    syncOptions:
+      - CreateNamespace=true
