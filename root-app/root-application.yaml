@@ -13,5 +13,5 @@ spec:
     directory:
       recurse: false
   destination:
-    server: https://172.16.0.49:6443
+    server: https://192.168.10.50:6443
     namespace: default
